@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+  <!-- Background -->
+  <rect width="480" height="480" fill="#ffffff"/>
+  
+  <!-- Outer circle -->
+  <circle cx="240" cy="240" r="180" fill="none" stroke="#2563eb" stroke-width="8"/>
+  
+  <!-- Inner circle -->
+  <circle cx="240" cy="240" r="140" fill="#eff6ff"/>
+  
+  <!-- Lighthouse body -->
+  <polygon points="240,100 210,280 270,280" fill="#2563eb"/>
+  
+  <!-- Lighthouse top -->
+  <rect x="215" y="90" width="50" height="20" fill="#f97316" rx="4"/>
+  
+  <!-- Light beam left -->
+  <polygon points="215,100 120,140 130,160 220,120" fill="#f97316" opacity="0.8"/>
+  
+  <!-- Light beam right -->
+  <polygon points="265,100 360,140 350,160 260,120" fill="#f97316" opacity="0.8"/>
+  
+  <!-- Circuit lines -->
+  <line x1="180" y1="320" x2="300" y2="320" stroke="#2563eb" stroke-width="3"/>
+  <line x1="200" y1="340" x2="280" y2="340" stroke="#2563eb" stroke-width="3"/>
+  <line x1="160" y1="360" x2="320" y2="360" stroke="#2563eb" stroke-width="3"/>
+  
+  <!-- Circuit nodes -->
+  <circle cx="180" cy="320" r="6" fill="#f97316"/>
+  <circle cx="300" cy="320" r="6" fill="#f97316"/>
+  <circle cx="200" cy="340" r="5" fill="#2563eb"/>
+  <circle cx="280" cy="340" r="5" fill="#2563eb"/>
+  <circle cx="160" cy="360" r="4" fill="#f97316"/>
+  <circle cx="320" cy="360" r="4" fill="#f97316"/>
+  
+  <!-- MCP text -->
+  <text x="240" y="400" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#1e40af" text-anchor="middle">MCP</text>
+  
+  <!-- Pharos text -->
+  <text x="240" y="440" font-family="Arial, sans-serif" font-size="20" fill="#6b7280" text-anchor="middle">PHAROS SKILL</text>
+</svg>
